@@ -160,12 +160,7 @@ Today, I am looking for new challenges where I can unite my two main drivers: **
 
 - 📞 **Phone (AR):** +54 9 381 560 6434  
 - 💼 **LinkedIn:** https://www.linkedin.com/in/sebastian-soraire-developer/  
-- 🌐 **Portfolio:** https://myportfolio.abouttech.org/  
+- 🌐 **Portfolio:** https://ing-soraire.24studio.net/
 - 🐙 **GitHub:** https://github.com/music1991  
 
 ---
-
-## 📊 Current Projects
-
-- **24Studio:** https://24studio.net
-- **Teams Improve:** https://auth-app-demo-delta.vercel.app
