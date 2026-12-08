@@ -53,9 +53,9 @@ Full résumé on my [portfolio](https://ing-soraire.24studio.net/about).
 | Project | Description | Stack |
 |---|---|---|
 | [My-portfolio](https://github.com/music1991/My-portfolio) | Bilingual portfolio with static SEO pre-rendering, tested contact API and CI | React, TypeScript, Vite, Vitest |
-| [auth_app — Teams Improve](https://github.com/music1991/auth_app) | **University thesis:** team performance platform — tasks, evaluations, analytics, training ROI | Next.js, PostgreSQL, Jest, Cypress |
-| [services](https://github.com/music1991/services) | Real-time presence, uploads and Google Forms webhook for Teams Improve | Node.js, Express, Socket.IO |
-| [UserManagementAPI](https://github.com/music1991/UserManagementAPI) + [users-app](https://github.com/music1991/users-app) | Users API with JWT, refresh tokens and roles, plus its React client | ASP.NET Core 8, EF Core, React |
+| [teams_improve-app](https://github.com/music1991/teams_improve-app) | **University thesis (Teams Improve):** team performance platform — tasks, evaluations, analytics, training ROI | Next.js, PostgreSQL, Jest, Cypress |
+| [teams_improve-service](https://github.com/music1991/teams_improve-service) | Real-time presence, uploads and Google Forms webhook for Teams Improve | Node.js, Express, Socket.IO |
+| [UserManagementAPI](https://github.com/music1991/UserManagementAPI) + [users-app](https://github.com/music1991/users-app) | Users API with JWT, refresh tokens and roles, plus its React client with a profile photo editor and a UI in Spanish, English and German | ASP.NET Core 8, EF Core, React |
 | [shared-pwa-frontend](https://github.com/music1991/shared-pwa-frontend) + [backend](https://github.com/music1991/shared-pwa-backend) | Installable PWA with role-based Web Push notifications | React, Service Workers, Express |
 | [listen_and_speak](https://github.com/music1991/listen_and_speak) | Pronunciation practice in Spanish and English | React, Web Speech API |
 
