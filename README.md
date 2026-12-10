@@ -8,6 +8,10 @@ React · React Native · Next.js · Node.js · TypeScript · AI Integrations · 
 
 ---
 
+<p align="center">
+  <img src="assets/sdd-flow.svg" alt="Doc → Spec → Code → UI: from a requirements doc to a formal spec, code and a working interface" width="100%">
+</p>
+
 ## 👨‍💻 About me
 
 I apply engineering to software development with a main focus on the JavaScript ecosystem
