@@ -1,6 +1,6 @@
 # Hello World! I'm Sebastián Soraire 👋
 
-**Information Systems Engineer (Universidad Tecnológica Nacional – Facultad Regional Tucumán) · Full Stack Developer**  
+**Information Systems Engineer (Universidad Tecnológica Nacional, Facultad Regional Tucumán) · Full Stack Developer**  
 React · React Native · Next.js · Node.js · TypeScript · AI Integrations · Secure LLM Apps and AI Safety  
 📍 Tucumán, Argentina
 
@@ -17,7 +17,7 @@ React · React Native · Next.js · Node.js · TypeScript · AI Integrations · 
 I apply engineering to software development with a main focus on the JavaScript ecosystem
 (React, React Native, Next.js, Node.js and TypeScript), adapting to whatever stack each project needs.
 I've been working in IT for more than six years, and I'm passionate about how engineering can improve people's lives.
-I also build AI-powered solutions — LLM integrations, RAG, agents and multi-agent orchestration — with a focus on
+I also build AI-powered solutions (LLM integrations, RAG, agents and multi-agent orchestration) with a focus on
 secure LLM applications and responsible AI adoption.
 
 For three years I was part of an Argentinian fintech, where I grew both technically and personally;
@@ -36,11 +36,11 @@ and I'm looking for new challenges where I can merge my two main drives: **techn
 
 | Role | Company | Period |
 |---|---|---|
-| Teacher — Applied AI Diploma | UTN – Facultad Regional Tucumán | Apr 2026 – Present |
-| Software Engineer (Collaborator) | [Pampa Solutions Tech](https://pampasolutionstech.com/) | Feb 2026 – Present |
-| Software Engineer (Freelance) | [24 Studio](https://24studio.net/) | Oct 2025 – Present |
-| Frontend Developer (React JS & React Native) | [TotalCoin](https://landing.totalcoin.com) — fintech | Jul 2022 – Aug 2025 |
-| Systems Analyst | [FLASH Postal Services](https://flashlogistica.com.ar/) | Aug 2020 – Jul 2022 |
+| Teacher (Applied AI Diploma) | UTN (Facultad Regional Tucumán) | Apr 2026 to Present |
+| Software Engineer (Collaborator) | [Pampa Solutions Tech](https://pampasolutionstech.com/) | Feb 2026 to Present |
+| Software Engineer (Freelance) | [24 Studio](https://24studio.net/) | Oct 2025 to Present |
+| Frontend Developer (React JS & React Native) | [TotalCoin](https://landing.totalcoin.com) (fintech) | Jul 2022 to Aug 2025 |
+| Systems Analyst | [FLASH Postal Services](https://flashlogistica.com.ar/) | Aug 2020 to Jul 2022 |
 
 **Highlights**
 
@@ -60,7 +60,7 @@ Summary on my [portfolio](https://ing-soraire.24studio.net/about).
 | Project | Description | Stack |
 |---|---|---|
 | [My-portfolio](https://github.com/music1991/My-portfolio) | Bilingual portfolio with static SEO pre-rendering, tested contact API and CI | React, TypeScript, Vite, Vitest |
-| [teams_improve-app](https://github.com/music1991/teams_improve-app) | **University thesis (Teams Improve):** team performance platform — tasks, evaluations, analytics, training ROI | Next.js, PostgreSQL, Jest, Cypress |
+| [teams_improve-app](https://github.com/music1991/teams_improve-app) | **University thesis (Teams Improve):** team performance platform (tasks, evaluations, analytics, training ROI) | Next.js, PostgreSQL, Jest, Cypress |
 | [teams_improve-service](https://github.com/music1991/teams_improve-service) | Real-time presence, uploads and Google Forms webhook for Teams Improve | Node.js, Express, Socket.IO |
 | [UserManagementAPI](https://github.com/music1991/UserManagementAPI) + [users-app](https://github.com/music1991/users-app) | Users API with JWT, refresh tokens and roles, plus its React client with a profile photo editor and a UI in Spanish, English and German | ASP.NET Core 8, EF Core, React |
 | [shared-pwa-frontend](https://github.com/music1991/shared-pwa-frontend) + [backend](https://github.com/music1991/shared-pwa-backend) | Installable PWA with role-based Web Push notifications | React, Service Workers, Express |
@@ -120,8 +120,8 @@ Summary on my [portfolio](https://ing-soraire.24studio.net/about).
 
 ## 🎓 Education
 
-- **Information Systems Engineering** — UTN, Facultad Regional Tucumán *(2026)*
-- **Information Systems Analyst** — UTN, Facultad Regional Tucumán *(2019)*
+- **Information Systems Engineering** (UTN, Facultad Regional Tucumán, 2026)
+- **Information Systems Analyst** (UTN, Facultad Regional Tucumán, 2019)
 - Node.js & Next.js training *(2025)* · Leadership course, Escuela de Oratoria y Liderazgo Argentina *(2025)* · React JS training *(2022)*
 - English: B2, ongoing classes since 2025
 
