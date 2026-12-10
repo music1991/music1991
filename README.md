@@ -1,4 +1,4 @@
-# Hello World! I'm Sebastián Soraire 👋
+# Hello World! I'm Sebastián Soraire 👋🎓
 
 **Information Systems Engineer (Universidad Tecnológica Nacional, Facultad Regional Tucumán) · Full Stack Developer**  
 React · React Native · Next.js · Node.js · TypeScript · AI Integrations · Secure LLM Apps and AI Safety  
