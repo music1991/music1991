@@ -9,7 +9,7 @@ React · React Native · Next.js · Node.js · TypeScript · AI Integrations · 
 ---
 
 <p align="center">
-  <img src="assets/dev-flows.svg" alt="Two development flows: classic software lifecycle (Requirements → Design → Code → Test → Deploy → Maintain) and AI-assisted spec-driven flow (Doc → Spec → Code → UI)" width="100%">
+  <img src="assets/dev-flows.svg" alt="Two development flows: classic software lifecycle (Requirements → Design → Code → Test → Deploy → Maintain) and agentic engineering (Spec → Plan → Tasks → Implement → Verify → Deploy, with a feedback loop)" width="100%">
 </p>
 
 ## 👨‍💻 About me
