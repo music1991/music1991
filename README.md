@@ -22,7 +22,7 @@ Today I work as a freelance Software Engineer at **24 Studio** and **Pampa Solut
 end to end: understanding the problem and the business, proposing the right architecture, and implementing,
 testing, deploying and improving it with agile methodologies and user feedback.
 
-I'm also a lecturer in UTN's **Applied Artificial Intelligence Diploma**, training professionals in generative AI,
+I'm also a teacher in UTN's **Applied Artificial Intelligence Diploma**, training professionals in generative AI,
 automation and the responsible adoption of these tools. I keep learning continuously (English B2, first steps in German),
 and I'm looking for new challenges where I can merge my two main drives: **technology and the human factor**.
 
@@ -32,7 +32,7 @@ and I'm looking for new challenges where I can merge my two main drives: **techn
 
 | Role | Company | Period |
 |---|---|---|
-| Lecturer — Applied AI Diploma | UTN – Facultad Regional Tucumán | Apr 2026 – Present |
+| Teacher — Applied AI Diploma | UTN – Facultad Regional Tucumán | Apr 2026 – Present |
 | Software Engineer (Collaborator) | [Pampa Solutions Tech](https://pampasolutionstech.com/) | Feb 2026 – Present |
 | Software Engineer (Freelance) | [24 Studio](https://24studio.net/) | Oct 2025 – Present |
 | Frontend Developer (React JS & React Native) | [TotalCoin](https://landing.totalcoin.com) — fintech | Jul 2022 – Aug 2025 |
@@ -47,7 +47,7 @@ and I'm looking for new challenges where I can merge my two main drives: **techn
 - **24 Studio / Pampa Solutions Tech:** production web and mobile apps with React, Next.js and React Native,
   REST API integrations, code reviews, testing and CI/CD.
 
-Full résumé on my [portfolio](https://ing-soraire.24studio.net/about).
+Summary on my [portfolio](https://ing-soraire.24studio.net/about).
 
 ---
 
