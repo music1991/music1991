@@ -1,9 +1,10 @@
 # Hello World! I'm Sebastián Soraire 👋
 
-**Information Systems Engineer (UTN, 2026) · Systems Analyst · Software Engineer**
-React · React Native · Next.js · Node.js · TypeScript — 📍 Tucumán, Argentina
+**Information Systems Engineer (Universidad Tecnológica Nacional – Facultad Regional Tucumán) · Full Stack Developer**  
+React · React Native · Next.js · Node.js · TypeScript · AI Integrations · Secure LLM Apps and AI Safety  
+📍 Tucumán, Argentina
 
-🌐 [ing-soraire.24studio.net](https://ing-soraire.24studio.net/) · 💼 [LinkedIn](https://www.linkedin.com/in/sebastian-soraire-developer/)
+🌐 [ing-soraire.24studio.net](https://ing-soraire.24studio.net/) · 💼 [LinkedIn](https://www.linkedin.com/in/ingeniero-soraire/)
 
 ---
 
@@ -12,6 +13,8 @@ React · React Native · Next.js · Node.js · TypeScript — 📍 Tucumán, Arg
 I apply engineering to software development with a main focus on the JavaScript ecosystem
 (React, React Native, Next.js, Node.js and TypeScript), adapting to whatever stack each project needs.
 I've been working in IT for more than six years, and I'm passionate about how engineering can improve people's lives.
+I also build AI-powered solutions — LLM integrations, RAG, agents and multi-agent orchestration — with a focus on
+secure LLM applications and responsible AI adoption.
 
 For three years I was part of an Argentinian fintech, where I grew both technically and personally;
 my leaders highlighted my **empathy, commitment and proactivity**.
@@ -64,19 +67,38 @@ Full résumé on my [portfolio](https://ing-soraire.24studio.net/about).
 ## 🛠️ Tech stack
 
 **Frontend**
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?logo=react)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
 
 **Backend**
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?logo=express)
+![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+
+**AI**
+![Generative AI](https://img.shields.io/badge/Generative_AI-412991)
+![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white)
+![NotebookLM](https://img.shields.io/badge/NotebookLM-4285F4?logo=google&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6566F1?logo=openrouter&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-0F766E)
+![AI Agents](https://img.shields.io/badge/AI_Agents-7C3AED)
+![Multi-agent orchestration](https://img.shields.io/badge/Multi--agent_orchestration-9333EA)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-2563EB)
+![Spec-Driven Development](https://img.shields.io/badge/Spec--Driven_Development-475569)
+![AI Safety](https://img.shields.io/badge/Secure_LLM_Apps_%26_AI_Safety-B91C1C)
 
 **Data & tools**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
@@ -86,6 +108,9 @@ Full résumé on my [portfolio](https://ing-soraire.24studio.net/about).
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?logo=cypress&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel)
+![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?logo=bitbucket&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-6DB33F)
 
 ---
 
@@ -101,5 +126,5 @@ Full résumé on my [portfolio](https://ing-soraire.24studio.net/about).
 ## 📫 Contact
 
 - 🌐 **Portfolio:** https://ing-soraire.24studio.net/
-- 💼 **LinkedIn:** https://www.linkedin.com/in/sebastian-soraire-developer/
+- 💼 **LinkedIn:** https://www.linkedin.com/in/ingeniero-soraire/
 - 📞 **Phone (AR):** +54 9 381 560 6434
